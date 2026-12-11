@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-11",
+  "day": "Friday, 11 December 2026",
+  "asof": "09:20 IST",
+  "mood": {"tone": "bear", "label": "Cautious to bearish", "line": "Fed hike + a 3% Wall Street crash + Asia down 3–4%. Nifty opened below 25,600; analysts watch 25,500 as the next support."},
+  "board": [
+    {"n": "S&P 500", "v": "7,047", "ch": "−2.9%", "dir": "dn"},
+    {"n": "Nasdaq", "v": "23,334", "ch": "−3.0%", "dir": "dn"},
+    {"n": "Dow", "v": "49,087", "ch": "−3.1%", "dir": "dn"},
+    {"n": "Nikkei", "v": "today", "ch": "−3.3%", "dir": "dn"},
+    {"n": "Kospi", "v": "today", "ch": "−4.4%", "dir": "dn"},
+    {"n": "Brent", "v": "$88.9", "ch": "−0.9%", "dir": "dn"},
+    {"n": "Gold fut.", "v": "", "ch": "−2.0%", "dir": "dn"},
+    {"n": "₹ / $", "v": "92.76", "ch": "steady", "dir": "flat"},
+    {"n": "US 10-yr", "v": "4.92%", "ch": "−4 bp", "dir": "dn"},
+    {"n": "Dollar index", "v": "105.8", "ch": "+1.1%", "dir": "up"}
+  ],
+  "gift": {"value": "25,650 – 25,695", "change": "−150 to −190 vs futures close", "note": "Business Standard at 9:16: Nifty slipped below 25,600 after the open."},
+  "nifty": {"close": 25719, "closeTxt": "25,719 (−244, −0.9%)", "res": [[26000, "Psychological level · big call OI for 15 Dec"], [25900, "Resistance zone start"], [25800, "Must regain to turn strong again"]], "sup": [[25600, "First support (already tested at open)"], [25500, "Retest target named by Religare · Kotak support"], [25487, "Daily 20 EMA"]]},
+  "tiles": [
+    {"key": "fed", "color": "purple", "title": "US Fed", "tone": "bear", "big": "+0.25%", "sub": "Rate now 4.00–4.25%",
+     "points": ["Second hike of 2026, every member agreed.", "Projections show two more hikes in 2027.", "Trump publicly criticised the hike."]},
+    {"key": "us", "color": "red", "title": "Wall Street", "tone": "bear", "big": "−3%", "sub": "All three indices down about 3%",
+     "points": ["All 11 S&P sectors fell; fear index (VIX) above 25.", "US inflation stuck at 3.7%.", "Nvidia −4.5%; a data-centre project was paused – AI funding fears."]},
+    {"key": "asia", "color": "pink", "title": "Asia this morning", "tone": "bear", "big": "−3 to −4%", "sub": "Nikkei −3.3% · Kospi −4.4%",
+     "points": ["Tech-heavy Japan and Korea hit hardest.", "Yesterday both had risen (Nikkei +0.8%, Kospi +1.7%)."]},
+    {"key": "eu", "color": "teal", "title": "Europe yesterday", "tone": "bear", "big": "−1%", "sub": "FTSE −0.9% · CAC −1.4%",
+     "points": ["Europe fell before the US slide deepened."]},
+    {"key": "oil", "color": "black", "title": "Crude oil", "tone": "mixed", "big": "$88.9", "sub": "Feb futures −0.9% this morning",
+     "points": ["West Asia attacks keep a floor under oil.", "Better supply outlook is pulling it lower today.", "Lower oil is good for India's inflation and rupee."]},
+    {"key": "gold", "color": "gold", "title": "Gold & silver", "tone": "bear", "big": "−2%", "sub": "Silver −3.8%",
+     "points": ["Rate hikes and a strong dollar weigh on metals.", "Gold had jumped 2.4% on Fed day, now giving it back."]},
+    {"key": "inr", "color": "green", "title": "Rupee", "tone": "mixed", "big": "92.76", "sub": "per US dollar, opened steady",
+     "points": ["Closed 92.75 yesterday (−17 paise).", "A strong dollar is the main pressure."]},
+    {"key": "fx", "color": "blue", "title": "Dollar & US yields", "tone": "bear", "big": "DXY 105.8", "sub": "+1.1% · 10-yr 4.92%",
+     "points": ["More Fed hikes expected → dollar up.", "A strong dollar usually pulls foreign money out of India."]},
+    {"key": "flows", "color": "emerald", "title": "FII / DII (10 Dec)", "tone": "bull", "big": "+₹8,930 cr", "sub": "FII +₹4,986 cr · DII +₹3,944 cr",
+     "points": ["FIIs bought for a second straight day – a support for Nifty.", "Both sets of institutions were buyers."]},
+    {"key": "india", "color": "saffron", "title": "India yesterday", "tone": "bear", "big": "−0.9%", "sub": "Nifty 25,719 · Sensex 83,840",
+     "points": ["Snapped a four-day winning run.", "Reliance −3% was the biggest drag.", "Midcaps and smallcaps −0.9%."]},
+    {"key": "stocks", "color": "cyan", "title": "Stocks in focus", "tone": "mixed", "big": "5 names", "sub": "From pre-market lists",
+     "points": ["SAIL · Adani Green · AU Small Finance Bank", "DCB Bank · NLC India", "Reliance after yesterday's 3% fall"]},
+    {"key": "events", "color": "violet", "title": "Today's events", "tone": "mixed", "big": "IPOs + US data", "sub": "Watch the rupee and flows too",
+     "points": ["IPOs open: Atomberg, Oravel (OYO), Govindah Nutrition.", "Listings: Integris Medtech, Travelstack, TMC Transformers.", "More US inflation data and Fed comments."]}
+  ],
+  "voices": [
+    {"who": "Vinod Nair", "firm": "Geojit", "says": "Rates staying higher for longer may hurt foreign inflows; Nifty keeps failing near 26,000."},
+    {"who": "Ajit Mishra", "firm": "Religare Broking", "says": "Below 25,800 the setup has turned cautious; a retest of 25,500 is possible."},
+    {"who": "Upstox research", "firm": "Trade setup", "says": "Short-term reversal unless Nifty reclaims its hourly averages; 20 EMA 25,487 is major support."},
+    {"who": "Kotak Neo", "firm": "Pre-market note", "says": "Resistance near 26,000, support near 25,500; Nifty needs 25,800 to regain strength."},
+    {"who": "Mint", "firm": "Market outlook", "says": "Support 25,600–25,500, resistance 25,900–26,000."}
+  ],
+  "desk": [
+    "Big gap-down + high fear: option prices will be costly and jumpy. The dip rule (buy below the call) suits this better than chasing.",
+    "Wait for the first 15 minutes before trusting a direction – gap-downs sometimes bounce in the first hour.",
+    "Watch 25,500: a clean break opens more downside; a hold there can give a sharp bounce.",
+    "Upsurge profit lock is live today – we'll check its exits this evening.",
+    "Option selling: rich premiums but big moves – let the stops work as planned."
+  ],
+  "note": "Opinions, not forecasts. Not financial advice.",
+  "sources": [
+    {"t": "Business Standard – Stock Market LIVE, 11 Dec", "u": "https://www.business-standard.com/markets/news/stock-market-live-december-11-nse-bse-sensex-today-nifty50-gift-nifty-rupee-today-126121100095_1.html"},
+    {"t": "Kotak Neo – Pre-market 11 Dec", "u": "https://www.kotakneo.com/news/market-news/pre-market-11-december-2026-gift-nifty-signals-weak-opening-as-feds-hawkish-outlook-and-us-sell-off-weigh-on-sentiment/"},
+    {"t": "Upstox – Trade setup for Dec 11", "u": "https://upstox.com/news/market-news/trading/trade-setup-for-dec-11-can-nifty-50-bounce-back-above-25-800-on-friday-gift-nifty-indicates-a-weak-start/article-204859/"},
+    {"t": "BusinessToday – Closing bell 10 Dec", "u": "https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-slide-as-tech-metal-shares-drag-whats-ahead-572425-2026-12-10"},
+    {"t": "GazeWire – US stocks slide as CPI holds at 3.7%", "u": "https://gazewire.com/economy/capital-markets/us-stocks-slide-as-november-cpi-holds-at-3-7-and-ai-capex-doubts-resurface"},
+    {"t": "Babypips – Market recap 9 Dec (Fed)", "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-09"},
+    {"t": "Babypips – Market recap 10 Dec", "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-10"},
+    {"t": "Bloomberg – Markets wrap 10 Dec", "u": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"},
+    {"t": "Mint via QuantMirror – Outlook 11 Dec", "u": "https://quantmirror.org/news/stock-market-outlook-today-11-dec-sensex-nifty-prediction-djia-s-p-nasda-ac94851b"}
+  ]
+}
