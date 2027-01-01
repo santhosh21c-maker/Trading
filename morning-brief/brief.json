@@ -1,54 +1,328 @@
-{"date":"2026-12-31","day":"Thursday, 31 December 2026","asof":"08:40 IST",
-"mood":{"tone":"mixed","label":"Cautious year-end","line":"GIFT Nifty points to a small bounce above Wednesday's 25,079 close, but a hawkish Fed, a third red day on Wall Street, US yields above 5% and firm crude keep the backdrop heavy on the last trading day of 2026."},
-"board":[
-{"n":"S&P 500","v":"7,331.44","ch":"−0.84%","dir":"dn"},
-{"n":"Nasdaq","v":"24,729.82","ch":"−0.83%","dir":"dn"},
-{"n":"Dow","v":"49,962.51","ch":"−0.98%","dir":"dn"},
-{"n":"Nikkei","v":"Closed","ch":"holiday","dir":"flat"},
-{"n":"Kospi","v":"Closed","ch":"holiday","dir":"flat"},
-{"n":"Hang Seng","v":"n/a","ch":"−0.5%","dir":"dn"},
-{"n":"Brent","v":"$86.5","ch":"+1.2%","dir":"up"},
-{"n":"Gold","v":"$3,529","ch":"+0.1%","dir":"up"},
-{"n":"₹/$","v":"93.68","ch":"+0.1%","dir":"up"},
-{"n":"US 10-yr","v":"5.06–5.09%","ch":"~flat","dir":"flat"},
-{"n":"Dollar index","v":"~107.0","ch":"+0.2%","dir":"up"}],
-"gift":{"value":"25,190–25,200","change":"≈ +110 to +120 vs Nifty's 25,079 close (down 0.2% vs its own last session)","note":"Points to a mildly higher Nifty open; some sites call it 'negative' because they compare with GIFT's own previous close."},
-"nifty":{"close":25078.65,"closeTxt":"25,078.65 (−196, −0.78%)",
-"res":[[25500,"Big call wall on both weekly and monthly OI; Anand Rathi's key hurdle"],[25300,"Univest resistance; near pivot R1 25,374"],[25200,"Daily pivot and heavy put OI flipped to overhead"]],
-"sup":[[25000,"Round number, near 50-day EMA (~25,050); every analyst's line in the sand"],[24800,"Top of Ajit Mishra's 24,600–24,800 correction zone"],[24500,"200-day EMA (Anand Rathi); big put base at 24,000 below"]]},
-"tiles":[
-{"key":"fed","color":"purple","title":"US Fed","tone":"bear","big":"4.00–4.25%","sub":"Minutes point to more hikes in 2027","points":["December minutes: unanimous quarter-point hike, a couple wanted a half-point","Almost all officials expect further increases next year","Higher-for-longer US rates keep pressure on emerging-market flows"]},
-{"key":"wall","color":"red","title":"Wall Street","tone":"bear","big":"S&P −0.84%","sub":"Third straight losing session","points":["Dow −493 pts to 49,962; Nasdaq −0.83% to 24,730","Small caps hit hardest: Russell 2000 −1.5%","VIX up 8% to 16.8; US futures slightly lower this morning"]},
-{"key":"asia","color":"pink","title":"Asia this morning","tone":"mixed","big":"Japan, Korea shut","sub":"Thin holiday trade","points":["Nikkei and Kospi closed for year-end holiday","Hang Seng about −0.5%; Shanghai about +0.6%","Singapore's FTSE index about −0.5%"]},
-{"key":"europe","color":"teal","title":"Europe","tone":"bull","big":"DAX +0.35%","sub":"Small gains on 30 Dec","points":["CAC 40 +0.11%","FTSE 100 +0.03%","Quiet, low-volume holiday session"]},
-{"key":"crude","color":"black","title":"Crude oil","tone":"bear","big":"Brent ~$86.5","sub":"+1.2% this morning","points":["Bounce after Wednesday's slide from the day's high","Reports of more tanker attacks near the Strait of Hormuz","Costly crude is a negative for India, the rupee and OMCs"]},
-{"key":"gold","color":"gold","title":"Gold & silver","tone":"mixed","big":"Gold ~$3,529","sub":"Silver ~$40.4","points":["Gold futures up about 0.2%","Silver little changed","Strong dollar and 5% yields cap the upside"]},
-{"key":"rupee","color":"green","title":"Rupee","tone":"bear","big":"₹93.68/$","sub":"Slightly weaker","points":["USD/INR up about 0.1%","Dollar near a 22-month high and costly oil weigh","Weak rupee tends to keep FIIs cautious"]},
-{"key":"usd","color":"blue","title":"Dollar & US yields","tone":"bear","big":"10-yr ~5.06%","sub":"Dollar index ~107","points":["US 10-year set to end the year above 5%, first time since 2001","2-year about 4.83%, 30-year about 5.47%","Dollar index near a 22-month high"]},
-{"key":"flows","color":"emerald","title":"FII / DII","tone":"mixed","big":"FII −₹369 cr","sub":"DII +₹2,479 cr (30 Dec)","points":["FIIs back to small selling after buying ₹4,731 cr on 29 Dec","DIIs keep absorbing supply","December so far: FII about +₹995 cr, DII about +₹38,107 cr"]},
-{"key":"india","color":"saffron","title":"India yesterday","tone":"bear","big":"Nifty −0.78%","sub":"25,079; Sensex 81,546 (−636)","points":["Bank Nifty 62,653 (−0.31%); India VIX 13.4 (+2.2%)","Fell from 25,496 high to 25,027 low — sold into strength","Losers: BSE −6.3%, Shriram Fin −4.1%, Tata Consumer −3.5%; gainers: Power Grid +2.6%, UltraTech +2.4%"]},
-{"key":"stocks","color":"cyan","title":"Stocks in focus","tone":"mixed","big":"Yes Bank, Jio Fin","sub":"Plus orders & deals","points":["Yes Bank: SMBC plans ₹53,180 cr infusion, stake to 62%; Jio Financial hit by cyber incident at payments bank","Orders: Tejas Networks ($77 mn), Premier Explosives (₹375 cr), JSW Energy 1,600 MW project, Gallantt Ispat","Patanjali Foods and Cupid saw heavy falls on 30 Dec"]},
-{"key":"events","color":"violet","title":"Today's events","tone":"mixed","big":"Last session of 2026","sub":"Normal trading day","points":["IRCTC: last day to buy for dividend eligibility","BSE adds 15% extra exposure margin on 22 F&O stocks from 1 Jan","Thin year-end volumes; December auto sales due from 1 Jan"]}],
-"voices":[
-{"who":"Ajit Mishra","firm":"via Business Standard","says":"A break under 25,000 could open a correction toward 24,600–24,800; prefers stock-specific trades."},
-{"who":"Mehul Kothari","firm":"Anand Rathi","says":"Cautiously positive while Nifty holds 25,000, helped by a positive hourly RSI divergence; 25,500 is the hurdle, 24,500 the risk below."},
-{"who":"Ankit Jaiswal","firm":"Univest","says":"Momentum soft with RSI near 43 and MACD below signal; sees supports at 25,000, 24,900, 24,700."},
-{"who":"Kunal Singla","firm":"Univest","says":"Option chain shows 25,500 as the heaviest call wall and a call-heavy PCR of 0.53, hinting at a cap above."}],
-"desk":[
-"GIFT signals a small gap-up into a weak trend: wait 15 minutes and let the first candle show whether the bounce holds or gets sold like yesterday.",
-"25,000 is the line everyone watches — a clean break below can speed the fall toward 24,800; holding it keeps a 25,200–25,300 bounce possible.",
-"Expected range from India VIX is roughly 24,870–25,290, so a range day is likely; keep targets modest.",
-"Year-end, thin volumes: moves can be jerky — size down and respect stops; the dip rule suits only if a real swing develops.",
-"VIX at 13.4 means option premiums are still fairly cheap; sellers have little cushion, buyers need a quick move."],
-"note":"Opinions, not forecasts. Not financial advice.",
-"sources":[
-{"t":"Business Standard – Stock Market LIVE, 31 Dec 2026","u":"https://www.business-standard.com/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"},
-{"t":"DSIJ – Pre-market update, 31 Dec 2026","u":"https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-positive-start-hawkish-fed-minutes-and-rising-crude-oil-in-focus-61294"},
-{"t":"Upstox – GIFT Nifty signals positive open for final day of 2026","u":"https://upstox.com/news/market-news/stocks/gift-nifty-futures-signal-positive-open-for-final-day-of-2026-on-dec-31-amid-a-4-4-pullback-in-crude-oil-prices/article-205850/"},
-{"t":"Yahoo Finance/AP – How major US stock indexes fared 12/30/2026","u":"https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html"},
-{"t":"The Company Chronicle – Stocks close lower on Fed hike signals","u":"https://thecompanychronicle.com/story/stocks-close-sp500-down-0-8-percent-fed-minutes-hike-vix-december-30-2026"},
-{"t":"Marketcalls – Post-market report 30 Dec 2026","u":"https://www.marketcalls.in/futures-and-options/post-market-report-30-december-2026.html"},
-{"t":"Marketcalls – Pre-market report 30 Dec 2026","u":"https://www.marketcalls.in/futures-and-options/pre-market-report-30-december-2026.html"},
-{"t":"Tapetide – FII and DII flows, December 2026","u":"https://tapetide.com/insight/reports/fii-dii-flows/2026-12"},
-{"t":"Anand Rathi – Share market prediction for tomorrow","u":"https://anandrathi.com/blog/share-market-prediction-tomorrow"},
-{"t":"Univest – Nifty 50 prediction for 31 Dec 2026","u":"https://univest.in/blogs/nifty-50-prediction-for-tomorrow-31-december-2026"}]}
+{
+ "date": "2027-01-01",
+ "day": "Friday, 1 January 2027",
+ "asof": "08:41 IST",
+ "mood": {
+  "tone": "bear",
+  "label": "Weak New Year start",
+  "line": "NSE is open today (no holiday); GIFT Nifty points about 100 points lower after Brent jumped 7% on US–Iran strike fears, US yields hit 5.2% and Wall Street ended 2026 with a fourth red day."
+ },
+ "board": [
+  {
+   "n": "S&P 500",
+   "v": "7,265.61",
+   "ch": "−0.90%",
+   "dir": "dn"
+  },
+  {
+   "n": "Nasdaq",
+   "v": "24,493.17",
+   "ch": "−0.96%",
+   "dir": "dn"
+  },
+  {
+   "n": "Dow",
+   "v": "49,520.78",
+   "ch": "−0.88%",
+   "dir": "dn"
+  },
+  {
+   "n": "Nikkei",
+   "v": "61,060 (closed today)",
+   "ch": "+0.50% last",
+   "dir": "flat"
+  },
+  {
+   "n": "Kospi",
+   "v": "5,178 (closed today)",
+   "ch": "−1.16% last",
+   "dir": "flat"
+  },
+  {
+   "n": "Hang Seng",
+   "v": "22,773 (closed today)",
+   "ch": "+0.22% last",
+   "dir": "flat"
+  },
+  {
+   "n": "Brent",
+   "v": "$90.33",
+   "ch": "+7.1%",
+   "dir": "up"
+  },
+  {
+   "n": "Gold",
+   "v": "$3,585",
+   "ch": "+1.8%",
+   "dir": "up"
+  },
+  {
+   "n": "₹/$",
+   "v": "93.46",
+   "ch": "−0.3% (₹ firmer)",
+   "dir": "dn"
+  },
+  {
+   "n": "US 10-yr",
+   "v": "5.21%",
+   "ch": "+15 bp",
+   "dir": "up"
+  },
+  {
+   "n": "Dollar index",
+   "v": "107.45",
+   "ch": "+0.42%",
+   "dir": "up"
+  }
+ ],
+ "gift": {
+  "value": "≈25,207",
+  "change": "−102 (−0.4%) vs Nifty's 25,310 close (7:39 am)",
+  "note": "Points to a gap-down open of around 100 points; Nifty open not yet known at 08:41."
+ },
+ "nifty": {
+  "close": 25309.9,
+  "closeTxt": "25,309.90 (+231, +0.92%)",
+  "res": [
+   [
+    25500,
+    "Biggest call OI wall (~1.87 lakh lots); LKP's Vatsal Bhuva's hurdle; near pivot R2 25,486"
+   ],
+   [
+    25450,
+    "DSIJ resistance; 20-day average ~25,464 just above"
+   ],
+   [
+    25400,
+    "Pivot R1 ~25,398; Univest's first resistance"
+   ]
+  ],
+  "sup": [
+   [
+    25200,
+    "Pivot ~25,222 and GIFT Nifty's level; Bhuva's first support"
+   ],
+   [
+    25133,
+    "Pivot S1; DSIJ support at 25,150"
+   ],
+   [
+    25000,
+    "Biggest put OI wall (~1.27 lakh lots); Supertrend ~24,980"
+   ]
+  ]
+ },
+ "tiles": [
+  {
+   "key": "fed",
+   "color": "purple",
+   "title": "US Fed",
+   "tone": "bear",
+   "big": "More hikes",
+   "sub": "December minutes lean hawkish",
+   "points": [
+    "Minutes showed most officials expect further rate hikes",
+    "Next Fed meeting 26–27 January",
+    "Hike talk keeps US yields and the dollar firm"
+   ]
+  },
+  {
+   "key": "wall",
+   "color": "red",
+   "title": "Wall Street",
+   "tone": "bear",
+   "big": "S&P −0.90%",
+   "sub": "Fourth straight red day to end 2026",
+   "points": [
+    "S&P 7,266, Nasdaq 24,493 (−0.96%), Dow 49,521 (−0.88%)",
+    "Chip and AI stocks led the fall; energy held up",
+    "S&P 500 up about 6% for 2026 but down four months in a row, longest since 2011"
+   ]
+  },
+  {
+   "key": "asia",
+   "color": "pink",
+   "title": "Asia this morning",
+   "tone": "mixed",
+   "big": "Closed",
+   "sub": "Most Asian markets shut for New Year",
+   "points": [
+    "Last sessions: Nikkei +0.5%, Hang Seng +0.2%, Kospi −1.2%, Shanghai +0.8%",
+    "No live Asian lead today, so GIFT Nifty and crude matter more",
+    "US markets also closed today"
+   ]
+  },
+  {
+   "key": "europe",
+   "color": "teal",
+   "title": "Europe",
+   "tone": "mixed",
+   "big": "FTSE +0.1%",
+   "sub": "Quiet, short year-end session",
+   "points": [
+    "FTSE 100 10,960 (+0.11%), CAC 40 8,378 (−0.32%)",
+    "DAX last at 26,585 (30 Dec session)",
+    "Europe is closed today for New Year"
+   ]
+  },
+  {
+   "key": "crude",
+   "color": "black",
+   "title": "Crude oil",
+   "tone": "bear",
+   "big": "$90.33",
+   "sub": "Brent +7.1% in one day",
+   "points": [
+    "Jump on reports the US is weighing fresh strikes on Iran",
+    "WTI $80.87 (+5.9%)",
+    "Bad for India's import bill, the rupee, OMCs, paints and airlines"
+   ]
+  },
+  {
+   "key": "gold",
+   "color": "gold",
+   "title": "Gold & silver",
+   "tone": "mixed",
+   "big": "$3,585",
+   "sub": "Gold +1.8%, silver +5.4%",
+   "points": [
+    "COMEX silver $42.44 on safe-haven buying",
+    "MCX gold ₹1,24,440/10g; silver ₹1,50,200/kg",
+    "Geopolitical fear is lifting metals"
+   ]
+  },
+  {
+   "key": "rupee",
+   "color": "green",
+   "title": "Rupee",
+   "tone": "mixed",
+   "big": "₹93.46/$",
+   "sub": "Closed firmer from 93.71",
+   "points": [
+    "Later indicative quote near 93.58",
+    "Oil spike and a stronger dollar may pull it weaker today",
+    "RBI steadying remains likely near record lows"
+   ]
+  },
+  {
+   "key": "dollar",
+   "color": "blue",
+   "title": "Dollar & US yields",
+   "tone": "bear",
+   "big": "10-yr 5.21%",
+   "sub": "Up from 5.06% a day earlier",
+   "points": [
+    "Dollar index 107.45 (+0.42%)",
+    "High US yields pull money away from emerging markets",
+    "Watch for FII selling if yields stay above 5%"
+   ]
+  },
+  {
+   "key": "fii",
+   "color": "emerald",
+   "title": "FII / DII",
+   "tone": "bull",
+   "big": "FII +₹1,493 cr",
+   "sub": "DII +₹1,283 cr (31 Dec, provisional)",
+   "points": [
+    "Both bought on the last day of 2026",
+    "December so far: FII about +₹2,488 cr, DII about +₹39,389 cr",
+    "FIIs still net short index futures (~99,500 contracts)"
+   ]
+  },
+  {
+   "key": "india",
+   "color": "saffron",
+   "title": "India yesterday",
+   "tone": "bull",
+   "big": "Nifty +0.92%",
+   "sub": "25,309.90; Sensex 82,249 (+703)",
+   "points": [
+    "Bank Nifty 62,960 (+0.49%); India VIX 13.37",
+    "Metals led; pharma fell ~3%, AC makers down up to 6% on copper costs",
+    "Nifty ended 2026 lower, breaking a 10-year yearly winning run"
+   ]
+  },
+  {
+   "key": "stocks",
+   "color": "cyan",
+   "title": "Stocks in focus",
+   "tone": "mixed",
+   "big": "Autos, Yes Bank",
+   "sub": "December auto sales due today",
+   "points": [
+    "Yes Bank: SMBC stake could rise to about 62% (needs approvals)",
+    "L&T: data-centre unit moved to Vyoma.AI for ₹1,275 cr; NCC orders ₹1,763 cr; RVNL L1 bid",
+    "IRCTC record date today; OMCs, paints, airlines on crude watch"
+   ]
+  },
+  {
+   "key": "events",
+   "color": "violet",
+   "title": "Today's events",
+   "tone": "mixed",
+   "big": "Auto sales, GST",
+   "sub": "NSE open; global markets shut",
+   "points": [
+    "December auto sales and GST collections through the day",
+    "US 15% duty on refined copper imports starts today",
+    "Final manufacturing PMI on 4 January, 10:30 am"
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "who": "Vatsal Bhuva",
+   "firm": "LKP Securities",
+   "says": "Supports at 25,200 then 25,000; a push to 25,400–25,500 is possible, but a real bullish turn needs a firm move back above 25,800, so stay careful."
+  },
+  {
+   "who": "Vinod Nair",
+   "firm": "Geojit Investments",
+   "says": "2026 broke a decade of yearly gains because of the US–Iran conflict, costly crude and RBI tightening, yet strong home fundamentals should give 2027 a steady base."
+  },
+  {
+   "who": "Kunal Singla",
+   "firm": "Univest",
+   "says": "Option data frames 25,000 as a floor and 25,500 as a ceiling, with a put-call ratio of 0.76 that leans cautious."
+  }
+ ],
+ "desk": [
+  "Gap-down open expected (~100 points): wait 15 minutes before the first entry and let the opening range form.",
+  "Key line is 25,200 (pivot + GIFT level): holding it after 9:30 favours a bounce; losing it opens 25,133 and then 25,000.",
+  "Crude +7% and yields at 5.2% are real headwinds: keep size small and do not chase green candles into 25,400–25,500.",
+  "India VIX is low at 13.4, so option premiums are cheap for buyers and thin for sellers; a sharp oil move could lift VIX fast.",
+  "The dip rule suits today only if Nifty opens weak and holds 25,200 or 25,000; skip it if the gap keeps extending."
+ ],
+ "note": "Opinions, not forecasts. Not financial advice.",
+ "sources": [
+  {
+   "t": "DSIJ – Pre-Market Update: GIFT Nifty signals weak start; Brent surges 7.1% above $90",
+   "u": "https://insights.dsij.in/dsijarticledetail/pre-market-update-gift-nifty-signals-weak-start-brent-crude-surges-71-above-90-61318"
+  },
+  {
+   "t": "Business Standard – Stock Market Close: Sensex, Nifty end 2026's final session 0.9% higher",
+   "u": "https://www.business-standard.com/amp/markets/news/stock-market-live-december-31-nse-bse-sensex-today-nifty50-gift-nifty-cupid-share-price-ipo-today-126123100071_1.html"
+  },
+  {
+   "t": "StockTitan – Stock Market Today, December 31, 2026",
+   "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+  },
+  {
+   "t": "The Bay Area Brief – Wall Street closes out turbulent 2026",
+   "u": "https://thebayareabrief.com/articles/wall-street-2026-final-close-sp500-7266-dow-49521-longest-monthly-skid-2011-dec-31-2026"
+  },
+  {
+   "t": "Univest – Nifty 50 prediction for tomorrow, 1 Jan 2027",
+   "u": "https://univest.in/blogs/nifty-50-prediction-for-tomorrow-1-january-2027"
+  },
+  {
+   "t": "Quantsapp – FII DII data today (31 Dec)",
+   "u": "https://www.quantsapp.com/fii-dii"
+  },
+  {
+   "t": "Dhan – Is New Year's Day 1 January 2027 a stock market holiday?",
+   "u": "https://dhan.co/blog/news/is-new-years-day-1st-january-2027-a-stock-market-holiday/"
+  }
+ ]
+}
